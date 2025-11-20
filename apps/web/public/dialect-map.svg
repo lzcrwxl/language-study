@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" role="img" aria-label="上海市各主要方言分布示意图">
+  <defs>
+    <style><![CDATA[
+      .label { font-family: "Noto Sans SC", Arial, sans-serif; font-size: 14px; fill: #222; }
+      .legend-label { font-family: "Noto Sans SC", Arial, sans-serif; font-size: 14px; fill: #333; }
+      .legend-title { font-family: "Noto Sans SC", Arial, sans-serif; font-size: 16px; font-weight: 700; fill: #111; }
+      .panel-title { font-family: "Noto Sans SC", Arial, sans-serif; font-size: 18px; font-weight: 700; fill: #111; }
+      .water { fill: #9ee8ef; }
+      .stroke { stroke: #555; stroke-width: 1; }
+    ]]></style>
+  </defs>
+  
+  <!-- 背景海面 -->
+  <rect x="0" y="0" width="800" height="560" class="water" />
+  
+  <!-- 崇明群岛（示意） -->
+  <g>
+    <path d="M120,60 C200,40 280,60 330,90 C300,120 220,130 150,110 Z" fill="#7b8a4a" class="stroke" />
+    <text x="190" y="85" class="label">崇明话</text>
+  </g>
+  
+  <!-- 浦东（示意） -->
+  <g>
+    <path d="M470,170 L690,170 L740,280 L700,430 L520,420 L460,320 Z" fill="#2b6ef3" class="stroke" />
+    <text x="560" y="260" class="label">浦东方言</text>
+  </g>
+  
+  <!-- 市区（示意） -->
+  <g>
+    <path d="M410,250 L470,250 L500,300 L470,360 L400,360 L370,320 Z" fill="#9aa0a6" class="stroke" />
+    <text x="410" y="310" class="label">上海市区方言</text>
+  </g>
+  
+  <!-- 松江（示意） -->
+  <g>
+    <path d="M300,370 L380,370 L410,430 L360,500 L280,480 L250,420 Z" fill="#e53935" class="stroke" />
+    <text x="300" y="440" class="label">松江方言</text>
+  </g>
+  
+  <!-- 嘉定（示意） -->
+  <g>
+    <path d="M280,250 L360,250 L380,290 L360,330 L290,320 L260,280 Z" fill="#8d6e63" class="stroke" />
+    <text x="290" y="300" class="label">嘉定方言</text>
+  </g>
+  
+  <!-- 金山（示意） -->
+  <g>
+    <path d="M200,460 L280,480 L260,540 L170,520 L150,480 Z" fill="#6a1b9a" class="stroke" />
+    <text x="190" y="510" class="label" fill="#fff">金山方言</text>
+  </g>
+  
+  <!-- 吴江（示意） -->
+  <g>
+    <path d="M420,470 L520,470 L560,520 L460,530 L420,500 Z" fill="#fb8c00" class="stroke" />
+    <text x="450" y="505" class="label">吴江方言</text>
+  </g>
+  
+  <!-- 标题面板 -->
+  <g>
+    <rect x="24" y="18" width="320" height="80" rx="8" ry="8" fill="#ffffff" stroke="#ddd" />
+    <text x="40" y="50" class="panel-title">上海市主要方言分布（示意图）</text>
+    <text x="40" y="72" class="legend-label" fill="#666">非精确地理图，仅用于教学展示</text>
+  </g>
+  
+  <!-- 图例 -->
+  <g>
+    <rect x="610" y="30" width="160" height="220" rx="10" ry="10" fill="#ffffff" stroke="#ddd" />
+    <text x="630" y="55" class="legend-title">图例</text>
+    
+    <rect x="630" y="78" width="18" height="18" fill="#9aa0a6" stroke="#555" />
+    <text x="655" y="92" class="legend-label">上海市区话</text>
+    
+    <rect x="630" y="108" width="18" height="18" fill="#2b6ef3" stroke="#555" />
+    <text x="655" y="122" class="legend-label">浦东方言</text>
+    
+    <rect x="630" y="138" width="18" height="18" fill="#e53935" stroke="#555" />
+    <text x="655" y="152" class="legend-label">松江方言</text>
+    
+    <rect x="630" y="168" width="18" height="18" fill="#8d6e63" stroke="#555" />
+    <text x="655" y="182" class="legend-label">嘉定方言</text>
+    
+    <rect x="630" y="198" width="18" height="18" fill="#7b8a4a" stroke="#555" />
+    <text x="655" y="212" class="legend-label">崇明方言</text>
+    
+    <rect x="630" y="228" width="18" height="18" fill="#6a1b9a" stroke="#555" />
+    <text x="655" y="242" class="legend-label">金山方言</text>
+    
+    <rect x="630" y="258" width="18" height="18" fill="#fb8c00" stroke="#555" />
+    <text x="655" y="272" class="legend-label">吴江方言</text>
+  </g>
+</svg>
